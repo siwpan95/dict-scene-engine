@@ -444,3 +444,10 @@ export default class Achievements extends Service {
 1. cordis 的清理 effect 得以执行 —— 音效临时 WAV 不再残留在系统临时目录（实测 5 个 → 0 个）
 2. 输出不被截断 —— `npm start > log.txt` 尾部完整
 3. 引擎可嵌入宿主程序，不再强行终结进程
+
+
+## 许可
+
+- MIT，见 [LICENSE](LICENSE)。
+
+<!-- 补写记账：dict-scene-engine · 本段由 allin 仓 tools/publish_area_license_fields.py 依据本仓 LICENSE 文件实读补写 -->
