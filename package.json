@@ -12,6 +12,7 @@
     "start:hmr": "node --expose-internals game.js",
     "build:hmr": "node scripts/build-hmr.mjs",
     "lint:content": "node scripts/lint-content.mjs",
+    "lint:skills": "node scripts/lint-skills.mjs",
     "test": "node tests/e2e.mjs",
     "test:cli": "node tests/cli.mjs",
     "test:traverse": "node tests/traverse.mjs",
@@ -35,6 +36,7 @@
     "plugins/",
     "vendor/",
     "scripts/",
+    "skills/",
     "LICENSE",
     "README.md"
   ],

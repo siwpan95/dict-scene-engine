@@ -446,6 +446,20 @@ export default class Achievements extends Service {
 3. 引擎可嵌入宿主程序，不再强行终结进程
 
 
+## 技能分层（SKILL.md 渐进披露）
+
+`skills/` 放的是**给人/agent 看的入口与子技能**，与 `plugins/`（运行时能力）不是一回事：
+
+```bash
+npm run lint:skills        # 检查 frontmatter、目录名一致、子技能链接不悬空
+```
+
+- `skills/dse/SKILL.md`：带 `name` / `description` frontmatter 的总入口，只负责选路；
+- `skills/dse/content.md`、`skills/runbook.md`：按需读取的子技能，避免一次塞满上下文。
+
+约定借鉴自 OpenFilm 的 `SKILL.md` 分层，未复制其代码；内容包与插件机制仍由本仓自持。
+新增技能时只需在 `skills/<name>/SKILL.md` 写 frontmatter，并把子技能链接写全——门禁会拦悬空链接。
+
 ## 许可
 
 - MIT，见 [LICENSE](LICENSE)。
