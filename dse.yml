@@ -393,6 +393,14 @@
         ms: 70
         wave: square
         gain: 0.2
+  # 第三方插件（模块.类名）：AI 生成接口
+- id: plugins.ai_gen.AiGenService
+  config:
+    endpoint: http://127.0.0.1:8010/v1
+    model: hf-local-4b
+    temperature: 0.9
+    max_tokens: 200
+
 - id: hot-reload
   config:
     paths:

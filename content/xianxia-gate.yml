@@ -58,12 +58,24 @@ scenes:
     choices:
       - text: 取那柄无锋钝剑
         do: { 'flags.blunt': true, 'dao': 2 }
-        goto: x-hall
+        goto: x-ai
       - text: 取剑冢深处最亮的一柄
         do: { 'flags.bright': true, 'mana': 3 }
-        goto: x-hall
+        goto: x-ai
       - text: 一柄不取，只抱拳作揖
         do: { 'dao': 1 }
+        goto: x-ai
+
+  # —— AI 接口演示：mode: ai 由第三方插件 plugins.ai_gen.AiGenService 接管 ——
+  # 生成结果写入 {ai.last}；reroll 重写、end 继续。端点不可用时降级为普通场景。
+  x-ai:
+    title: 雾中 · 无名
+    text: |
+      剑冢在你身后合拢。雾更浓了，前面既没有路，也没有人。
+      你听见雾里有人说话，可听不清说的是什么。
+      你的道心是 {dao}。雾里的声音又响了一次，这回近了些。
+    choices:
+      - text: 继续走进雾里（可输入 ai <提示> 让叙事即兴生成）
         goto: x-hall
   x-hall:
     title: 清微殿 · 问对
