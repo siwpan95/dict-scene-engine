@@ -74,6 +74,8 @@ scenes:
       「可曾取剑？」
       你答：「{flags.blunt}」
     choices:
+      - text: 先向殿前的执事打听底细
+        goto: x-dialogue
       - text: 如实作答，不辩一词
         do: { 'dao': 2 }
         goto: x-end-true
@@ -82,6 +84,31 @@ scenes:
         goto: x-end-true
       - text: 低头不语，等长老发落
         goto: x-end-plain
+
+  # —— 积木演示：mode: dialogue 由 dialogue 插件接管，topics 即问答字典 ——
+  x-dialogue:
+    title: 清微殿 · 执事问话
+    text: |
+      执事是个瘦高的中年道人，袖口磨得发白。他把你引到廊下：
+      「问吧。殿上三位，最不耐烦空手来的。」
+    mode: dialogue
+    dialogue:
+      npc: 清微执事
+      notes: 3
+      onEnd: x-hall
+      topics:
+        - id: mirror
+          name: 镜中之人是谁
+          reply: 「镜照的是道心，不是脸。你在镜前迟疑，它便笑；你若坦然，它便也坦然。」
+          effect: { 'dao': 1 }
+        - id: sword
+          name: 无锋剑有何用
+          reply: 「有锋的剑伤人，无锋的剑伤己。你若取的是那柄，往后要受的苦，比谁都多。」
+          effect: { 'dao': 1, 'flags.bluntHint': true }
+        - id: master
+          name: 闭眼的长老是谁
+          reply: 「那位啊……三十年前他也是从石阶第一级上来的。你猜他当年劈没劈镜？」
+          effect: { 'flags.masterHint': true }
   x-end-true:
     title: 结局 · 入山
     text: |
