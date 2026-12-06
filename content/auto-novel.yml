@@ -1,0 +1,153 @@
+# 自动生成：tools/text2dse_pack.py（12 幕）
+# 来源：ai-dacao data/train.jsonl 的 good 小说片段
+# 范式：hushi.yml —— 第二人称 + 两条状态轴（approach/withdraw）+ 每幕二选一
+pack:
+  id: auto-novel
+  name: 自动剧情包
+  entry: n001
+  description: 由小说片段自动转换的互动剧情（规则生成，非模型再创作）
+  author: ai-dacao
+  version: 0.1.0
+  modes: []
+
+scenes:
+  n001:
+    title: 第 1 幕
+    text: |
+      你问他那天泵房里还出过什么事，他想了想，说那天晚上有只猫，橘色的，不是他养的，后来就不见了。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n002
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n002
+  n002:
+    title: 第 2 幕
+    text: |
+      三样东西，各出现过一回——一回就是一回，数得清。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n003
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n003
+  n003:
+    title: 第 3 幕
+    text: |
+      定规矩的人不写数额，也不去找担保人，只定书面同意才算数，和不得追加为被执行人。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n004
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n004
+  n004:
+    title: 第 4 幕
+    text: |
+      接种登记抄件：小满写的日期，被铅笔划了一道的"余名"。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n005
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n005
+  n005:
+    title: 第 5 幕
+    text: |
+      收工那天，你在父亲工具箱底翻见一枚没盖过的火漆印，暗红，像凝住的血，边角还沾着木屑。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n006
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n006
+  n006:
+    title: 第 6 幕
+    text: |
+      定字典的人不判案，不划字，不定格子，不算差额，现在连你认不认都不问了，他只定签收算什么。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n007
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n007
+  n007:
+    title: 第 7 幕
+    text: |
+      柯无衍捏着那枚贴片，贴片冰凉，薄得能透出他掌纹的走向。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n008
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n008
+  n008:
+    title: 第 8 幕
+    text: |
+      他躺在册子里，把这一行看了又看，像看一个不该存在的东西。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n009
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n009
+  n009:
+    title: 第 9 幕
+    text: |
+      裂缝不宽，从北到南斜斜一道，边缘却整齐得骇人——不是撕裂，是**裁开**的，像有人拿一把看不见的裁纸刀，顺着城市的天际线，轻轻划了一道。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n010
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n010
+  n010:
+    title: 第 10 幕
+    text: |
+      屋里静下来那一下，你听见窗户外面有人在数脚步——三下，停，三下。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n011
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n011
+  n011:
+    title: 第 11 幕
+    text: |
+      现实世界，苏然的表情从最初的尴尬，慢慢变得有些不服输，手指在键盘上的操作也稍微认真起来。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n012
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n012
+  n012:
+    title: 第 12 幕
+    text: |
+      不过若是他依然还是那么站着，恐怕就真的要在这个班级里“鹤立鸡群”了。
+    choices:
+      - text: 迎上去。
+        do: { 'approach': 1 }
+        goto: n-end
+      - text: 退一步。
+        do: { 'withdraw': 1 }
+        goto: n-end
+  n-end:
+    title: 尾声
+    text: |
+      你停在最后一幕的边上。走近 {approach} 次，退开 {withdraw} 次。
+      故事没有给答案，只留下你站过的位置。
+    choices:
+      - text: 合上书。
+        goto: n-end
