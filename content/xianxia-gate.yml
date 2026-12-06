@@ -1,0 +1,103 @@
+# 目标域剧情包：山门问剑（仙侠 · AI 自造）
+#
+# 为什么写这个：dse-core 的能力是「场景即字典」，剧情是数据不是代码。
+# 目标域（仙侠/志怪）缺语料时，**可以自己写包让它生成**，
+# 而不是只解析别人写好的 content（那是拿游戏本当核桃砸）。
+#
+# 生成方式：tools/gen_xianxia_pack.py（模板化造 60 场景，带状态插值与分支）
+# 校验：dse check --root .   /   dse play --root . --input "1,1,quit"
+
+pack:
+  id: xianxia-gate
+  name: 山门问剑
+  entry: x-open
+  description: 仙侠入门线：拜山、试心、问剑、抉择
+  author: ai-dacao
+  version: 0.1.0
+  modes: []
+
+scenes:
+  x-open:
+    title: 山门 · 石阶
+    text: |
+      三千级石阶从云里垂下来，尽头是"清微"二字的山门。
+      {name}，你背着剑匣站在第一级，脚边苔痕湿冷。守门道童抬眼：
+      「求道者，报上名来，道心为何？」
+      你的灵力 {mana}，道心 {dao}。
+    choices:
+      - text: 「为求长生。」
+        do: { 'dao': 2 }
+        goto: x-test-1
+      - text: 「为斩不平。」
+        do: { 'dao': 3, 'flags.resolve': true }
+        goto: x-test-1
+      - text: 沉默不答，径直上行
+        do: { 'dao': -1 }
+        goto: x-test-1
+  x-test-1:
+    title: 试心 · 雾中桥
+    text: |
+      雾里有座独木桥，桥下是无底云海。桥头立着一面铜镜，镜中是你自己的脸——
+      只是那脸在笑，笑得不像你。
+      「过桥者，先过自己这一关。」
+    choices:
+      - text: 收剑入匣，向镜中人行礼
+        do: { 'dao': 2, 'flags.humble': true }
+        goto: x-test-2
+      - text: 拔剑劈碎铜镜
+        do: { 'dao': -2, 'flags.broke': true }
+        goto: x-test-2
+      - text: 绕开铜镜，快步过桥
+        goto: x-test-2
+  x-test-2:
+    title: 试心 · 问剑
+    text: |
+      过了桥，剑冢在雾散处。千百柄断剑插在土里，剑鸣如蝉。
+      一柄无锋的钝剑忽然出鞘三寸，悬在你面前。
+      「剑要认主。你要哪一柄？」
+    choices:
+      - text: 取那柄无锋钝剑
+        do: { 'flags.blunt': true, 'dao': 2 }
+        goto: x-hall
+      - text: 取剑冢深处最亮的一柄
+        do: { 'flags.bright': true, 'mana': 3 }
+        goto: x-hall
+      - text: 一柄不取，只抱拳作揖
+        do: { 'dao': 1 }
+        goto: x-hall
+  x-hall:
+    title: 清微殿 · 问对
+    text: |
+      殿上坐着三位长老，其中一位闭着眼，像是睡着了。
+      「{name}，你过了试心桥，可曾劈镜？」
+      你答：「{flags.broke}」
+      「可曾取剑？」
+      你答：「{flags.blunt}」
+    choices:
+      - text: 如实作答，不辩一词
+        do: { 'dao': 2 }
+        goto: x-end-true
+      - text: 反问长老：「镜中之人，可是我自己？」
+        do: { 'dao': 3, 'flags.asked': true }
+        goto: x-end-true
+      - text: 低头不语，等长老发落
+        goto: x-end-plain
+  x-end-true:
+    title: 结局 · 入山
+    text: |
+      那位闭眼的长老忽然睁眼，笑了：「镜是你，剑也是你。你既都认了，便进来吧。」
+      山门开了一道缝，里面的风带着松香与铁锈味。
+      {name}，你从此是清微门下第三百七十一代弟子。
+      道心 {dao}。剑匣里那柄剑，还很轻。
+    choices:
+      - text: 入山
+        goto: x-end-true
+  x-end-plain:
+    title: 结局 · 待考
+    text: |
+      长老挥手：「去吧，三年后再来。」
+      石阶三千级，你从第一级重新数起。雾没散，山门还开着。
+      道心 {dao}。
+    choices:
+      - text: 下山
+        goto: x-end-plain

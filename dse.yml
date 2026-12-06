@@ -23,6 +23,7 @@
     - ./content/caravan.yml
     - ./content/town-trade.yml
     - ./content/wuxia.yml
+    - ./content/xianxia-gate.yml
     - ./content/scifi.yml
     - ./content/horror.yml
     - ./content/loop.yml
