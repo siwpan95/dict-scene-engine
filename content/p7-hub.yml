@@ -1,0 +1,145 @@
+pack:
+  id: p7-hub
+  name: 续章目录
+  entry: p7.start
+  description: P7 增量线的统一入口（平行扩展，不影响本体结局）
+scenes:
+  p7.start:
+    title: 续章 · 目录
+    text: 你翻过一页新的目录。这里的每一条线都是平行扩展，读不读都不改变原先那些结局的意义。灯下还有几行小字，记着这些故事彼此呼应的地方：一盏灯、一本簿子、一句没说完的证词，都可能在另一条线上重新出现。
+    choices:
+    - text: 翻第一页
+      goto: p7.page1
+    - text: 翻第二页
+      goto: p7.page2
+    - text: 翻第三页
+      goto: p7.page3
+    - text: 合上目录，把读过的都留在心里
+      goto: p7.epilogue
+  p7.epilogue:
+    title: 续章 · 合卷
+    text: '你把目录合上，灯芯恰好爆了一声。纸上那些名字没有消失：有人在雪庄对质，有人在渡口等雾散，有人把一封家书从边塞带到江南，也有人在星港的尽头把信号重新发出去。
+
+      你没有把这些故事排成一条线。它们本来就各自完整，只是在某一页、某一句上彼此照见。下一次翻开时，你或许会从另一页开始；那时先前的答案会换一副模样，像老朋友换了件外衣，站在门口等你认出来。
+
+      灯灭之前，你把书签夹回原处。故事停在这里，路还长。
+
+      窗外的风换了个方向，吹得旧纸沙沙作响。你忽然想起最早那个村庄的晨雾：告示牌上写着失落之剑的赏金，那时你以为那只是故事的开始。现在你知道，开始不止一次——每一条被补全的线，都是某个人的清晨，都有一张写着价码的纸，也都有一个最终没有按价码结算的人。
+
+      你吹灭灯，把钥匙留在门下。下一位来的人会需要它。'
+  p7.page1:
+    title: 续章 · 第 1 页
+    text: 目录上列着一批尚未走完的路。挑一条，或翻到下一页。有些路通往旧识，有些只是陌生人留下的一句证词；走完一条再回来，页边的批注会不一样。
+    choices:
+    - text: 碎片札记
+      goto: p7.auto-novel.hub
+    - text: 山门问剑
+      goto: p7.xianxia-gate.hub
+    - text: 续篇·cubicle
+      goto: p7.cubicle.hub
+    - text: 续篇·firefly
+      goto: p7.firefly.hub
+    - text: 续篇·gear
+      goto: p7.gear.hub
+    - text: 续篇·grad
+      goto: p7.grad.hub
+    - text: 续篇·harbor3
+      goto: p7.harbor3.hub
+    - text: 续篇·horror
+      goto: p7.horror.hub
+    - text: 续篇·hushi-extra
+      goto: p7.hushi-extra.hub
+    - text: 续篇·lantern
+      goto: p7.lantern.hub
+    - text: 续篇·layer3
+      goto: p7.layer3.hub
+    - text: 续篇·loop2
+      goto: p7.loop2.hub
+    - text: 续篇·noodle
+      goto: p7.noodle.hub
+    - text: 续篇·promote
+      goto: p7.promote.hub
+    - text: 续篇·rpg
+      goto: p7.rpg.hub
+    - text: 续篇·scifi
+      goto: p7.scifi.hub
+    - text: 续篇·shadow
+      goto: p7.shadow.hub
+    - text: 回到目录
+      goto: p7.start
+  p7.page2:
+    title: 续章 · 第 2 页
+    text: 目录上列着一批尚未走完的路。挑一条，或翻到下一页。有些路通往旧识，有些只是陌生人留下的一句证词；走完一条再回来，页边的批注会不一样。
+    choices:
+    - text: 续篇·starport
+      goto: p7.starport.hub
+    - text: 续篇·town-trade
+      goto: p7.town-trade.hub
+    - text: 续篇·water
+      goto: p7.water.hub
+    - text: 续篇·whisper
+      goto: p7.whisper.hub
+    - text: 续篇·demo
+      goto: p7.demo.hub
+    - text: 续篇·starport-case
+      goto: p7.starport-case.hub
+    - text: 续篇·demo-deep
+      goto: p7.demo-deep.hub
+    - text: 续篇·starport-case2
+      goto: p7.starport-case2.hub
+    - text: 续篇·caravan
+      goto: p7.caravan.hub
+    - text: 续篇·wuxia
+      goto: p7.wuxia.hub
+    - text: 续篇·loop
+      goto: p7.loop.hub
+    - text: 续篇·post
+      goto: p7.post.hub
+    - text: 续篇·river
+      goto: p7.river.hub
+    - text: 续篇·hushi
+      goto: p7.hushi.hub
+    - text: 续篇·snow
+      goto: p7.snow.hub
+    - text: 续篇·crossing
+      goto: p7.crossing.hub
+    - text: 续篇·garrison
+      goto: p7.garrison.hub
+    - text: 回到目录
+      goto: p7.start
+  p7.page3:
+    title: 续章 · 第 3 页
+    text: 目录上列着一批尚未走完的路。挑一条，或翻到下一页。有些路通往旧识，有些只是陌生人留下的一句证词；走完一条再回来，页边的批注会不一样。
+    choices:
+    - text: 续篇·midnight
+      goto: p7.midnight.hub
+    - text: 续篇·ferry
+      goto: p7.ferry.hub
+    - text: 续篇·castle-pre
+      goto: p7.castle-pre.hub
+    - text: 续篇·starport-echo
+      goto: p7.starport-echo.hub
+    - text: 续篇·teahouse
+      goto: p7.teahouse.hub
+    - text: 续篇·siege
+      goto: p7.siege.hub
+    - text: 续篇·changan
+      goto: p7.changan.hub
+    - text: 雾港旅馆
+      goto: p7.fog-harbor.hub
+    - text: 过路簿
+      goto: p7.crossing-book.hub
+    - text: 晚自习的第三扇窗
+      goto: p7.night-window.hub
+    - text: 盐引
+      goto: p7.salt-yin.hub
+    - text: 清微别传·剑炉
+      goto: p7.sword-furnace.hub
+    - text: 纸上人
+      goto: p7.paper-people.hub
+    - text: 候鸟
+      goto: p7.migratory-birds.hub
+    - text: 长夜信号
+      goto: p7.long-night-signal.hub
+    - text: 回到目录
+      goto: p7.start

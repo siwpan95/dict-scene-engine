@@ -1,0 +1,424 @@
+pack:
+  id: migratory-birds
+  name: 候鸟
+  entry: p7.migratory-birds.hub
+  description: 候鸟
+scenes:
+  p7.migratory-birds.hub:
+    title: 候鸟 · 续章
+    text: '旧街角的茶肆。有人刚刚离开，茶还温着，杯沿留着一道印。
+
+      多年未见的人注意到：门口的鞋摆得很整齐，鞋尖却朝着屋外。
+
+      这一处细节，先前没有人提过，包括你自己。
+
+      窗闩从里面插着，外面的人却知道屋里的事。
+
+      影子比人先动。
+
+      这一刻你明白了：所谓运气，不过是有人替你挡过一次。
+
+      你手里有 {p7_migratory_birds} 条线索，够开一次口了。'
+    choices:
+    - text: 去查第 1 处 —— 柜台
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s1
+    - text: 去查第 2 处 —— 账本
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s2
+    - text: 去查第 3 处 —— 账本
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s3
+    - text: 去查第 4 处 —— 楼梯口
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s4
+    - text: 去查第 5 处 —— 账本
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s5
+    - text: 去查第 6 处 —— 楼梯口
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s6
+    - text: 去查第 7 处 —— 旧档
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s7
+    - text: 去查第 8 处 —— 账本
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s8
+    - text: 去查第 9 处 —— 井边
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s9
+    - text: 去查第 10 处 —— 账本
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s10
+    - text: 去查第 11 处 —— 柜台
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s11
+    - text: 去查第 12 处 —— 楼梯口
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s12
+    - text: 去查第 13 处 —— 楼梯口
+      once: true
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.s13
+    - text: 把线索摊开，问一句到底（已查 {p7_migratory_birds} 处）
+      if: p7_migratory_birds >= 3
+      goto: p7.migratory-birds.gate
+  p7.migratory-birds.s1:
+    title: 候鸟 · 线索 1
+    text: '旧街角的茶肆。廊下的灯一盏盏灭了，只剩尽头那盏还亮着。
+
+      多年未见的人注意到：门口的鞋摆得很整齐，鞋尖却朝着屋外。
+
+      名字是真的，日期却是假的——这比全假更麻烦。
+
+      纸页边缘发黄，只有最近一页还带着墨味。
+
+      你没有接话。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s2:
+    title: 候鸟 · 线索 2
+    text: '旧街角的茶肆。窗纸破了一处，风钻进来，把桌上的纸角掀起。
+
+      多年未见的人注意到：箱盖上的封条完整，箱底却湿了一片。
+
+      两人说法只差一个细节，偏偏那个细节最要紧。
+
+      那盏灯罩上蒙着一层灰，唯独正面被人擦净了。
+
+      灯芯轻轻一颤。
+
+      远处又响了一声，这一次你知道该往哪个方向看。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s3:
+    title: 候鸟 · 线索 3
+    text: '旧街角的茶肆。屋里静得能听见自己的呼吸，还有别的什么在数拍子。
+
+      多年未见的人注意到：名册上有一个名字被划掉，又被人用指甲描了一遍。
+
+      你想起先前听过的半句话，忽然明白它为什么没说完。
+
+      她说话时一直看着门口，像怕被第三个人听见。
+
+      灯芯轻轻一颤。
+
+      你没有回头，怕一回头就看见自己不想确认的东西。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s4:
+    title: 候鸟 · 线索 4
+    text: '旧街角的茶肆。墙缝里渗着水，沿着砖面慢慢爬到脚边。
+
+      多年未见的人注意到：墙上的挂钟停在三点十七分。
+
+      没有人在场的时候，这件事仍然被人动了手脚。
+
+      铃舌被布缠住了，所以刚才那声不是铃响。
+
+      你把手收进袖里。
+
+      远处又响了一声，这一次你知道该往哪个方向看。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s5:
+    title: 候鸟 · 线索 5
+    text: '旧街角的茶肆。空气里有旧纸和潮木头的味道。
+
+      多年未见的人注意到：桌角有一圈水痕，杯子却不在桌上。
+
+      答案就在眼前，只是它被摆成了另一个问题的样子。
+
+      有人把话说到一半就停了，剩下的都写在眼神里。
+
+      你把手收进袖里。
+
+      有些话当时听着平常，现在却一句句回来找你。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s6:
+    title: 候鸟 · 线索 6
+    text: '旧街角的茶肆。门轴涩得厉害，推开时拖出长长的声响。
+
+      多年未见的人注意到：墙上的挂钟停在三点十七分。
+
+      那句话像是回答，其实是在试探你知道多少。
+
+      有人把话说到一半就停了，剩下的都写在眼神里。
+
+      你没有接话。
+
+      你想起自己曾是那个旁观的人，现在轮到被别人打量。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s7:
+    title: 候鸟 · 线索 7
+    text: '旧街角的茶肆。空气里有旧纸和潮木头的味道。
+
+      多年未见的人注意到：一小截蜡烛立在墙洞里，蜡泪流了满地。
+
+      没有人在场的时候，这件事仍然被人动了手脚。
+
+      那盏灯罩上蒙着一层灰，唯独正面被人擦净了。
+
+      他终于抬起头。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s8:
+    title: 候鸟 · 线索 8
+    text: '旧街角的茶肆。楼梯吱呀一声，像是有人停在了半级台阶上。
+
+      多年未见的人注意到：一页纸被压在镇纸下，露出半行字。
+
+      你注意到对方说这话时先看了一眼门。
+
+      她说话时一直看着门口，像怕被第三个人听见。
+
+      影子比人先动。
+
+      你想起自己曾是那个旁观的人，现在轮到被别人打量。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s9:
+    title: 候鸟 · 线索 9
+    text: '旧街角的茶肆。火盆里的炭爆了一声，火星落在靴尖上。
+
+      多年未见的人注意到：桌角有一圈水痕，杯子却不在桌上。
+
+      这里的时间对不上，谁都没提，但谁都清楚。
+
+      桌布上的酒渍已经干透，杯子却摆在干净的位置。
+
+      钟摆停了一拍。
+
+      你忽然分不清，是自己在查这件事，还是这件事在借你完成自己。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s10:
+    title: 候鸟 · 线索 10
+    text: '旧街角的茶肆。窗纸破了一处，风钻进来，把桌上的纸角掀起。
+
+      多年未见的人注意到：旧账的最后一页被撕掉，纸边还连着一线。
+
+      这一处细节，先前没有人提过，包括你自己。
+
+      那盏灯罩上蒙着一层灰，唯独正面被人擦净了。
+
+      那声音又近了些。
+
+      远处又响了一声，这一次你知道该往哪个方向看。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s11:
+    title: 候鸟 · 线索 11
+    text: '旧街角的茶肆。雨点敲在窗棂上，像有人在外面数数。
+
+      多年未见的人注意到：旧账的最后一页被撕掉，纸边还连着一线。
+
+      这一处细节，先前没有人提过，包括你自己。
+
+      你认得这个手势，却想不起是在谁身上见过。
+
+      纸角被风翻过去。
+
+      你没有立刻作答，因为答案会改变你接下来能问的问题。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s12:
+    title: 候鸟 · 线索 12
+    text: '旧街角的茶肆。有人刚刚离开，茶还温着，杯沿留着一道印。
+
+      多年未见的人注意到：墙上的挂钟停在三点十七分。
+
+      没有人在场的时候，这件事仍然被人动了手脚。
+
+      窗闩从里面插着，外面的人却知道屋里的事。
+
+      钟摆停了一拍。
+
+      你意识到，最先讲这件事的人，也许并不是亲眼所见。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.s13:
+    title: 候鸟 · 线索 13
+    text: '旧街角的茶肆。廊下的灯一盏盏灭了，只剩尽头那盏还亮着。
+
+      多年未见的人注意到：一页纸被压在镇纸下，露出半行字。
+
+      你认出那是熟人惯用的手法，心里咯噔一下。
+
+      你把那件东西翻过来，背面有一道被磨平的刻痕。
+
+      灯芯轻轻一颤。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      这一处让线索数来到 {p7_migratory_birds}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_migratory_birds: 1
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.gate:
+    title: 候鸟 · 当面对质
+    text: '旧街角的茶肆。窗纸破了一处，风钻进来，把桌上的纸角掀起。
+
+      多年未见的人注意到：炉灰里埋着一枚没烧透的铜片，边缘还热。
+
+      你把见过的几件事排在心里，排不出一个干净的结论。
+
+      墙角堆着几只空箱，最上面那只的锁是新的。
+
+      灯芯轻轻一颤。
+
+      你没有回头，怕一回头就看见自己不想确认的东西。
+
+      {p7_migratory_birds} 条线索摆在桌上，最要紧的那条你自己挑。'
+    choices:
+    - text: 再走一趟，补一处细节
+      goto: p7.migratory-birds.hub
+    - text: 按现在的判断开口
+      if: p7_migratory_birds >= 3
+      goto: p7.migratory-birds.bridge
+  p7.migratory-birds.bridge:
+    title: 候鸟 · 落笔之前
+    text: '旧街角的茶肆。天色暗得早，影子比人先一步到了墙根。
+
+      多年未见的人注意到：一小截蜡烛立在墙洞里，蜡泪流了满地。
+
+      那句话像是回答，其实是在试探你知道多少。
+
+      那盏灯罩上蒙着一层灰，唯独正面被人擦净了。
+
+      灯芯轻轻一颤。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      早先那句话在此刻回响：你查到的 {p7_migratory_birds} 条，只有一条真正改了结局。'
+    choices:
+    - text: 守住那条旧约
+      if: p7_migratory_birds >= 6
+      goto: p7.migratory-birds.end1
+    - text: 把真相留在纸上
+      goto: p7.migratory-birds.end2
+    - text: 暂且退堂，回去再想
+      goto: p7.migratory-birds.hub
+  p7.migratory-birds.end1:
+    title: 候鸟 · 结局 · 说出口
+    text: '旧街角的茶肆。远处传来一声闷响，听不出是门还是雷。
+
+      多年未见的人注意到：柜台上留着一道没擦干净的指印。
+
+      你想起先前听过的半句话，忽然明白它为什么没说完。
+
+      墙角堆着几只空箱，最上面那只的锁是新的。
+
+      钟摆停了一拍。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      你以 {p7_migratory_birds} 条线索作结。灯灭之前，事情终于有了名字。'
+  p7.migratory-birds.end2:
+    title: 候鸟 · 结局 · 留在纸上
+    text: '旧街角的茶肆。铜铃无风自响了一下，又很快安静下去。
+
+      多年未见的人注意到：灯芯烧成了蘑菇状，没人来剪。
+
+      你注意到对方说这话时先看了一眼门。
+
+      照片角落里多出半个人影，冲洗时没人注意到。
+
+      钟摆停了一拍。
+
+      你没有立刻作答，因为答案会改变你接下来能问的问题。
+
+      你以 {p7_migratory_birds} 条线索作结。灯灭之前，事情终于有了名字。'

@@ -23,6 +23,7 @@ dse play --root . --input "1,1,quit"   # 脚本模式：无交互跑线（CI 友
 | `dse doctor --root .` | 体检 + 内容模式 × 已装插件交叉核对 |
 | `dse saves --root .` | 列出存档位 |
 | `python scripts/stats_content.py` | 统计可达场景 / 结局 / 字数（内容规模以输出为准） |
+| `python scripts/gen_p7_content.py` | P7 增量线起草器（幂等；草稿需人工审校后入库） |
 
 ## 内容包格式（YAML）
 

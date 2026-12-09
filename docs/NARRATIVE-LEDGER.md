@@ -144,6 +144,56 @@
 | `flags.rpg.d2` | P6 跑团夜 第二骰已投 | `rpg.dice2` 选项 | `rpg.hub` 收尾入口条件 |
 | `flags.rpg.d3` | P6 跑团夜 第三骰已投 | `rpg.dice3` 选项 | `rpg.hub` 收尾入口条件 |
 
+| `p7_auto_novel` | P7《碎片札记》线索计数 | `p7.auto-novel.s*` 各选项 +1 | `p7.auto-novel.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_xianxia_gate` | P7《山门问剑》线索计数 | `p7.xianxia-gate.s*` 各选项 +1 | `p7.xianxia-gate.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_cubicle` | P7《续篇·cubicle》线索计数 | `p7.cubicle.s*` 各选项 +1 | `p7.cubicle.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_firefly` | P7《续篇·firefly》线索计数 | `p7.firefly.s*` 各选项 +1 | `p7.firefly.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_gear` | P7《续篇·gear》线索计数 | `p7.gear.s*` 各选项 +1 | `p7.gear.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_grad` | P7《续篇·grad》线索计数 | `p7.grad.s*` 各选项 +1 | `p7.grad.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_harbor3` | P7《续篇·harbor3》线索计数 | `p7.harbor3.s*` 各选项 +1 | `p7.harbor3.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_horror` | P7《续篇·horror》线索计数 | `p7.horror.s*` 各选项 +1 | `p7.horror.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_hushi_extra` | P7《续篇·hushi-extra》线索计数 | `p7.hushi-extra.s*` 各选项 +1 | `p7.hushi-extra.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_lantern` | P7《续篇·lantern》线索计数 | `p7.lantern.s*` 各选项 +1 | `p7.lantern.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_layer3` | P7《续篇·layer3》线索计数 | `p7.layer3.s*` 各选项 +1 | `p7.layer3.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_loop2` | P7《续篇·loop2》线索计数 | `p7.loop2.s*` 各选项 +1 | `p7.loop2.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_noodle` | P7《续篇·noodle》线索计数 | `p7.noodle.s*` 各选项 +1 | `p7.noodle.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_promote` | P7《续篇·promote》线索计数 | `p7.promote.s*` 各选项 +1 | `p7.promote.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_rpg` | P7《续篇·rpg》线索计数 | `p7.rpg.s*` 各选项 +1 | `p7.rpg.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_scifi` | P7《续篇·scifi》线索计数 | `p7.scifi.s*` 各选项 +1 | `p7.scifi.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_shadow` | P7《续篇·shadow》线索计数 | `p7.shadow.s*` 各选项 +1 | `p7.shadow.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_starport` | P7《续篇·starport》线索计数 | `p7.starport.s*` 各选项 +1 | `p7.starport.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_town_trade` | P7《续篇·town-trade》线索计数 | `p7.town-trade.s*` 各选项 +1 | `p7.town-trade.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_water` | P7《续篇·water》线索计数 | `p7.water.s*` 各选项 +1 | `p7.water.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_whisper` | P7《续篇·whisper》线索计数 | `p7.whisper.s*` 各选项 +1 | `p7.whisper.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_demo` | P7《续篇·demo》线索计数 | `p7.demo.s*` 各选项 +1 | `p7.demo.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_starport_case` | P7《续篇·starport-case》线索计数 | `p7.starport-case.s*` 各选项 +1 | `p7.starport-case.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_demo_deep` | P7《续篇·demo-deep》线索计数 | `p7.demo-deep.s*` 各选项 +1 | `p7.demo-deep.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_starport_case2` | P7《续篇·starport-case2》线索计数 | `p7.starport-case2.s*` 各选项 +1 | `p7.starport-case2.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_caravan` | P7《续篇·caravan》线索计数 | `p7.caravan.s*` 各选项 +1 | `p7.caravan.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_wuxia` | P7《续篇·wuxia》线索计数 | `p7.wuxia.s*` 各选项 +1 | `p7.wuxia.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_loop` | P7《续篇·loop》线索计数 | `p7.loop.s*` 各选项 +1 | `p7.loop.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_post` | P7《续篇·post》线索计数 | `p7.post.s*` 各选项 +1 | `p7.post.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_river` | P7《续篇·river》线索计数 | `p7.river.s*` 各选项 +1 | `p7.river.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_hushi` | P7《续篇·hushi》线索计数 | `p7.hushi.s*` 各选项 +1 | `p7.hushi.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_snow` | P7《续篇·snow》线索计数 | `p7.snow.s*` 各选项 +1 | `p7.snow.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_crossing` | P7《续篇·crossing》线索计数 | `p7.crossing.s*` 各选项 +1 | `p7.crossing.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_garrison` | P7《续篇·garrison》线索计数 | `p7.garrison.s*` 各选项 +1 | `p7.garrison.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_midnight` | P7《续篇·midnight》线索计数 | `p7.midnight.s*` 各选项 +1 | `p7.midnight.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_ferry` | P7《续篇·ferry》线索计数 | `p7.ferry.s*` 各选项 +1 | `p7.ferry.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_castle_pre` | P7《续篇·castle-pre》线索计数 | `p7.castle-pre.s*` 各选项 +1 | `p7.castle-pre.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_starport_echo` | P7《续篇·starport-echo》线索计数 | `p7.starport-echo.s*` 各选项 +1 | `p7.starport-echo.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_teahouse` | P7《续篇·teahouse》线索计数 | `p7.teahouse.s*` 各选项 +1 | `p7.teahouse.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_siege` | P7《续篇·siege》线索计数 | `p7.siege.s*` 各选项 +1 | `p7.siege.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_changan` | P7《续篇·changan》线索计数 | `p7.changan.s*` 各选项 +1 | `p7.changan.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_fog_harbor` | P7《雾港旅馆》线索计数 | `p7.fog-harbor.s*` 各选项 +1 | `p7.fog-harbor.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_crossing_book` | P7《过路簿》线索计数 | `p7.crossing-book.s*` 各选项 +1 | `p7.crossing-book.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_night_window` | P7《晚自习的第三扇窗》线索计数 | `p7.night-window.s*` 各选项 +1 | `p7.night-window.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_salt_yin` | P7《盐引》线索计数 | `p7.salt-yin.s*` 各选项 +1 | `p7.salt-yin.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_sword_furnace` | P7《清微别传·剑炉》线索计数 | `p7.sword-furnace.s*` 各选项 +1 | `p7.sword-furnace.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_paper_people` | P7《纸上人》线索计数 | `p7.paper-people.s*` 各选项 +1 | `p7.paper-people.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_migratory_birds` | P7《候鸟》线索计数 | `p7.migratory-birds.s*` 各选项 +1 | `p7.migratory-birds.gate` / `.bridge` / `.end*` 条件与插值 |
+| `p7_long_night_signal` | P7《长夜信号》线索计数 | `p7.long-night-signal.s*` 各选项 +1 | `p7.long-night-signal.gate` / `.bridge` / `.end*` 条件与插值 |
+
 ### 1.2 items（物品，含武器加成）
 
 | 路径 | 含义 | 获取处 | 读取处 | 战斗加成 |

@@ -182,3 +182,286 @@ scenes:
     choices:
     - text: 再走一遭这候补的衙门
       goto: '@restart'
+
+
+
+
+
+
+
+
+  p7.promote.hub:
+    title: 续篇·promote · 续章
+    text: '县衙后堂。天色暗得早，影子比人先一步到了墙根。
+
+      老书办注意到：账房的算盘珠子拨到一半，没人再动。
+
+      若按常理推，这一步该更早发生；有人把它挪后了。
+
+      那盏灯罩上蒙着一层灰，唯独正面被人擦净了。
+
+      有人咳了一声。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      你手里有 {p7_promote} 条线索，够开一次口了。'
+    choices:
+    - text: 去查第 1 处 —— 窗台
+      once: true
+      do:
+        p7_promote: 1
+      goto: p7.promote.s1
+    - text: 去查第 2 处 —— 楼梯口
+      once: true
+      do:
+        p7_promote: 1
+      goto: p7.promote.s2
+    - text: 去查第 3 处 —— 柜台
+      once: true
+      do:
+        p7_promote: 1
+      goto: p7.promote.s3
+    - text: 去查第 4 处 —— 照片背面
+      once: true
+      do:
+        p7_promote: 1
+      goto: p7.promote.s4
+    - text: 去查第 5 处 —— 柜台
+      once: true
+      do:
+        p7_promote: 1
+      goto: p7.promote.s5
+    - text: 去查第 6 处 —— 照片背面
+      once: true
+      do:
+        p7_promote: 1
+      goto: p7.promote.s6
+    - text: 去查第 7 处 —— 柜台
+      once: true
+      do:
+        p7_promote: 1
+      goto: p7.promote.s7
+    - text: 去查第 8 处 —— 旧档
+      once: true
+      do:
+        p7_promote: 1
+      goto: p7.promote.s8
+    - text: 把线索摊开，问一句到底（已查 {p7_promote} 处）
+      if: p7_promote >= 3
+      goto: p7.promote.gate
+  p7.promote.s1:
+    title: 续篇·promote · 线索 1
+    text: '县衙后堂。铜铃无风自响了一下，又很快安静下去。
+
+      老书办注意到：墙上的挂钟停在三点十七分。
+
+      痕迹太新了，新到像是故意留给你看的。
+
+      他递东西过来时用了两只手，像在交还什么旧物。
+
+      这一次，你没有退。
+
+      你忽然分不清，是自己在查这件事，还是这件事在借你完成自己。
+
+      这一处让线索数来到 {p7_promote}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_promote: 1
+      goto: p7.promote.hub
+  p7.promote.s2:
+    title: 续篇·promote · 线索 2
+    text: '县衙后堂。空气里有旧纸和潮木头的味道。
+
+      老书办注意到：绳结打的是水手结，和这里的人惯用的不一样。
+
+      你想起先前听过的半句话，忽然明白它为什么没说完。
+
+      鞋底沾着别处的泥，和这院子里的土色不同。
+
+      这一次，你没有退。
+
+      远处又响了一声，这一次你知道该往哪个方向看。
+
+      这一处让线索数来到 {p7_promote}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_promote: 1
+      goto: p7.promote.hub
+  p7.promote.s3:
+    title: 续篇·promote · 线索 3
+    text: '县衙后堂。月光斜斜切过地面，把一样东西照得发亮。
+
+      老书办注意到：名册上有一个名字被划掉，又被人用指甲描了一遍。
+
+      你注意到对方说这话时先看了一眼门。
+
+      铃舌被布缠住了，所以刚才那声不是铃响。
+
+      那声音又近了些。
+
+      这一刻你明白了：所谓运气，不过是有人替你挡过一次。
+
+      这一处让线索数来到 {p7_promote}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_promote: 1
+      goto: p7.promote.hub
+  p7.promote.s4:
+    title: 续篇·promote · 线索 4
+    text: '县衙后堂。月光斜斜切过地面，把一样东西照得发亮。
+
+      老书办注意到：箱盖上的封条完整，箱底却湿了一片。
+
+      两人说法只差一个细节，偏偏那个细节最要紧。
+
+      你摸到口袋里的旧物，它比昨天更凉了。
+
+      你把手收进袖里。
+
+      有些话当时听着平常，现在却一句句回来找你。
+
+      这一处让线索数来到 {p7_promote}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_promote: 1
+      goto: p7.promote.hub
+  p7.promote.s5:
+    title: 续篇·promote · 线索 5
+    text: '县衙后堂。墙缝里渗着水，沿着砖面慢慢爬到脚边。
+
+      老书办注意到：炉灰里埋着一枚没烧透的铜片，边缘还热。
+
+      这一处细节，先前没有人提过，包括你自己。
+
+      铃舌被布缠住了，所以刚才那声不是铃响。
+
+      纸角被风翻过去。
+
+      真正的代价从来不在当场，而在之后每一次重逢。
+
+      这一处让线索数来到 {p7_promote}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_promote: 1
+      goto: p7.promote.hub
+  p7.promote.s6:
+    title: 续篇·promote · 线索 6
+    text: '县衙后堂。廊下的灯一盏盏灭了，只剩尽头那盏还亮着。
+
+      老书办注意到：墙上的挂钟停在三点十七分。
+
+      这一处细节，先前没有人提过，包括你自己。
+
+      墙角堆着几只空箱，最上面那只的锁是新的。
+
+      你把手收进袖里。
+
+      真正的代价从来不在当场，而在之后每一次重逢。
+
+      这一处让线索数来到 {p7_promote}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_promote: 1
+      goto: p7.promote.hub
+  p7.promote.s7:
+    title: 续篇·promote · 线索 7
+    text: '县衙后堂。空气里有旧纸和潮木头的味道。
+
+      老书办注意到：柜台上留着一道没擦干净的指印。
+
+      那件东西本不该出现在这里，除非有人特意带来。
+
+      那盏灯罩上蒙着一层灰，唯独正面被人擦净了。
+
+      纸角被风翻过去。
+
+      你没有回头，怕一回头就看见自己不想确认的东西。
+
+      这一处让线索数来到 {p7_promote}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_promote: 1
+      goto: p7.promote.hub
+  p7.promote.s8:
+    title: 续篇·promote · 线索 8
+    text: '县衙后堂。楼梯吱呀一声，像是有人停在了半级台阶上。
+
+      老书办注意到：墙上多了一道新划痕，和旧的那些不在同一个方向。
+
+      这里的时间对不上，谁都没提，但谁都清楚。
+
+      墙角堆着几只空箱，最上面那只的锁是新的。
+
+      灯芯轻轻一颤。
+
+      你忽然分不清，是自己在查这件事，还是这件事在借你完成自己。
+
+      这一处让线索数来到 {p7_promote}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_promote: 1
+      goto: p7.promote.hub
+  p7.promote.gate:
+    title: 续篇·promote · 当面对质
+    text: '县衙后堂。屋里静得能听见自己的呼吸，还有别的什么在数拍子。
+
+      老书办注意到：门槛外侧的泥土被翻松过，像是刚埋了什么。
+
+      名字是真的，日期却是假的——这比全假更麻烦。
+
+      账簿上的数字很整齐，整齐得不像随手记的。
+
+      那声音又近了些。
+
+      手心出了汗，你把手插进袖口，继续往前走。
+
+      {p7_promote} 条线索摆在桌上，最要紧的那条你自己挑。'
+    choices:
+    - text: 再走一趟，补一处细节
+      goto: p7.promote.hub
+    - text: 按现在的判断开口
+      if: p7_promote >= 3
+      goto: p7.promote.bridge
+  p7.promote.bridge:
+    title: 续篇·promote · 落笔之前
+    text: '县衙后堂。墙缝里渗着水，沿着砖面慢慢爬到脚边。
+
+      老书办注意到：柜台上留着一道没擦干净的指印。
+
+      若按常理推，这一步该更早发生；有人把它挪后了。
+
+      鞋底沾着别处的泥，和这院子里的土色不同。
+
+      有人咳了一声。
+
+      你没有回头，怕一回头就看见自己不想确认的东西。
+
+      早先那句话在此刻回响：你查到的 {p7_promote} 条，只有一条真正改了结局。'
+    choices:
+    - text: 收束这件事
+      goto: p7.promote.end1
+    - text: 暂且退堂，回去再想
+      goto: p7.promote.hub
+  p7.promote.end1:
+    title: 续篇·promote · 结局 · 说出口
+    text: '县衙后堂。楼梯吱呀一声，像是有人停在了半级台阶上。
+
+      老书办注意到：桌角有一圈水痕，杯子却不在桌上。
+
+      那件东西本不该出现在这里，除非有人特意带来。
+
+      纸页边缘发黄，只有最近一页还带着墨味。
+
+      你没有接话。
+
+      你没有回头，怕一回头就看见自己不想确认的东西。
+
+      你以 {p7_promote} 条线索作结。灯灭之前，事情终于有了名字。'

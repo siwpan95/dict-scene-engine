@@ -56,6 +56,15 @@
     - ./content/harbor3.yml
     - ./content/layer3.yml
     - ./content/rpg.yml
+    - ./content/fog-harbor.yml
+    - ./content/crossing-book.yml
+    - ./content/night-window.yml
+    - ./content/salt-yin.yml
+    - ./content/sword-furnace.yml
+    - ./content/paper-people.yml
+    - ./content/migratory-birds.yml
+    - ./content/long-night-signal.yml
+    - ./content/p7-hub.yml
 - id: state
   config:
     loopKeep:
@@ -115,6 +124,55 @@
       promoteBend: 0
       sanity: 5
       harbor3Evidence: 0
+      p7_auto_novel: 0
+      p7_caravan: 0
+      p7_castle_pre: 0
+      p7_changan: 0
+      p7_crossing: 0
+      p7_crossing_book: 0
+      p7_cubicle: 0
+      p7_demo: 0
+      p7_demo_deep: 0
+      p7_ferry: 0
+      p7_firefly: 0
+      p7_fog_harbor: 0
+      p7_garrison: 0
+      p7_gear: 0
+      p7_grad: 0
+      p7_harbor3: 0
+      p7_horror: 0
+      p7_hushi: 0
+      p7_hushi_extra: 0
+      p7_lantern: 0
+      p7_layer3: 0
+      p7_long_night_signal: 0
+      p7_loop: 0
+      p7_loop2: 0
+      p7_midnight: 0
+      p7_migratory_birds: 0
+      p7_night_window: 0
+      p7_noodle: 0
+      p7_paper_people: 0
+      p7_post: 0
+      p7_promote: 0
+      p7_river: 0
+      p7_rpg: 0
+      p7_salt_yin: 0
+      p7_scifi: 0
+      p7_shadow: 0
+      p7_siege: 0
+      p7_snow: 0
+      p7_starport: 0
+      p7_starport_case: 0
+      p7_starport_case2: 0
+      p7_starport_echo: 0
+      p7_sword_furnace: 0
+      p7_teahouse: 0
+      p7_town_trade: 0
+      p7_water: 0
+      p7_whisper: 0
+      p7_wuxia: 0
+      p7_xianxia_gate: 0
       harbor3Clues: {}
       items: {}
       flags:

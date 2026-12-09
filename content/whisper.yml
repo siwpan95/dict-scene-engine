@@ -146,3 +146,286 @@ scenes:
     choices:
     - text: 再走一遭这深巷
       goto: '@restart'
+
+
+
+
+
+
+
+
+  p7.whisper.hub:
+    title: 续篇·whisper · 续章
+    text: '巷子尽头的旧铺子。天色暗得早，影子比人先一步到了墙根。
+
+      守夜的老人注意到：柜台上留着一道没擦干净的指印。
+
+      那件东西本不该出现在这里，除非有人特意带来。
+
+      你摸到口袋里的旧物，它比昨天更凉了。
+
+      灯芯轻轻一颤。
+
+      你想起自己曾是那个旁观的人，现在轮到被别人打量。
+
+      你手里有 {p7_whisper} 条线索，够开一次口了。'
+    choices:
+    - text: 去查第 1 处 —— 炉灰
+      once: true
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.s1
+    - text: 去查第 2 处 —— 炉灰
+      once: true
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.s2
+    - text: 去查第 3 处 —— 账本
+      once: true
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.s3
+    - text: 去查第 4 处 —— 柜台
+      once: true
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.s4
+    - text: 去查第 5 处 —— 门后
+      once: true
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.s5
+    - text: 去查第 6 处 —— 门后
+      once: true
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.s6
+    - text: 去查第 7 处 —— 柜台
+      once: true
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.s7
+    - text: 去查第 8 处 —— 柜台
+      once: true
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.s8
+    - text: 把线索摊开，问一句到底（已查 {p7_whisper} 处）
+      if: p7_whisper >= 3
+      goto: p7.whisper.gate
+  p7.whisper.s1:
+    title: 续篇·whisper · 线索 1
+    text: '巷子尽头的旧铺子。有人刚刚离开，茶还温着，杯沿留着一道印。
+
+      守夜的老人注意到：箱盖上的封条完整，箱底却湿了一片。
+
+      两人说法只差一个细节，偏偏那个细节最要紧。
+
+      窗闩从里面插着，外面的人却知道屋里的事。
+
+      影子比人先动。
+
+      真正的代价从来不在当场，而在之后每一次重逢。
+
+      这一处让线索数来到 {p7_whisper}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.hub
+  p7.whisper.s2:
+    title: 续篇·whisper · 线索 2
+    text: '巷子尽头的旧铺子。屋里静得能听见自己的呼吸，还有别的什么在数拍子。
+
+      守夜的老人注意到：箱盖上的封条完整，箱底却湿了一片。
+
+      痕迹太新了，新到像是故意留给你看的。
+
+      窗闩从里面插着，外面的人却知道屋里的事。
+
+      那声音又近了些。
+
+      你意识到，最先讲这件事的人，也许并不是亲眼所见。
+
+      这一处让线索数来到 {p7_whisper}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.hub
+  p7.whisper.s3:
+    title: 续篇·whisper · 线索 3
+    text: '巷子尽头的旧铺子。雨点敲在窗棂上，像有人在外面数数。
+
+      守夜的老人注意到：照片背面写着日期，墨水比正面新。
+
+      这里的时间对不上，谁都没提，但谁都清楚。
+
+      你认得这个手势，却想不起是在谁身上见过。
+
+      你把手收进袖里。
+
+      这一刻你明白了：所谓运气，不过是有人替你挡过一次。
+
+      这一处让线索数来到 {p7_whisper}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.hub
+  p7.whisper.s4:
+    title: 续篇·whisper · 线索 4
+    text: '巷子尽头的旧铺子。风从檐角灌进来，灯焰矮了一截。
+
+      守夜的老人注意到：墙上多了一道新划痕，和旧的那些不在同一个方向。
+
+      这一处细节，先前没有人提过，包括你自己。
+
+      鞋底沾着别处的泥，和这院子里的土色不同。
+
+      你把手收进袖里。
+
+      手心出了汗，你把手插进袖口，继续往前走。
+
+      这一处让线索数来到 {p7_whisper}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.hub
+  p7.whisper.s5:
+    title: 续篇·whisper · 线索 5
+    text: '巷子尽头的旧铺子。街口的旗子被雨打湿，垂下来遮住了半块招牌。
+
+      守夜的老人注意到：炉灰里埋着一枚没烧透的铜片，边缘还热。
+
+      你想起先前听过的半句话，忽然明白它为什么没说完。
+
+      册子上同一天写了两遍，第二遍的字迹更急。
+
+      你没有接话。
+
+      你没有立刻作答，因为答案会改变你接下来能问的问题。
+
+      这一处让线索数来到 {p7_whisper}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.hub
+  p7.whisper.s6:
+    title: 续篇·whisper · 线索 6
+    text: '巷子尽头的旧铺子。屋里静得能听见自己的呼吸，还有别的什么在数拍子。
+
+      守夜的老人注意到：箱盖上的封条完整，箱底却湿了一片。
+
+      那件东西本不该出现在这里，除非有人特意带来。
+
+      那盏灯罩上蒙着一层灰，唯独正面被人擦净了。
+
+      灯芯轻轻一颤。
+
+      你忽然分不清，是自己在查这件事，还是这件事在借你完成自己。
+
+      这一处让线索数来到 {p7_whisper}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.hub
+  p7.whisper.s7:
+    title: 续篇·whisper · 线索 7
+    text: '巷子尽头的旧铺子。廊下的灯一盏盏灭了，只剩尽头那盏还亮着。
+
+      守夜的老人注意到：照片背面写着日期，墨水比正面新。
+
+      你注意到对方说这话时先看了一眼门。
+
+      她说话时一直看着门口，像怕被第三个人听见。
+
+      雪落在肩头，未化。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      这一处让线索数来到 {p7_whisper}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.hub
+  p7.whisper.s8:
+    title: 续篇·whisper · 线索 8
+    text: '巷子尽头的旧铺子。空气里有旧纸和潮木头的味道。
+
+      守夜的老人注意到：门口的鞋摆得很整齐，鞋尖却朝着屋外。
+
+      那句话像是回答，其实是在试探你知道多少。
+
+      桌布上的酒渍已经干透，杯子却摆在干净的位置。
+
+      你把手收进袖里。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      这一处让线索数来到 {p7_whisper}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_whisper: 1
+      goto: p7.whisper.hub
+  p7.whisper.gate:
+    title: 续篇·whisper · 当面对质
+    text: '巷子尽头的旧铺子。窗纸破了一处，风钻进来，把桌上的纸角掀起。
+
+      守夜的老人注意到：井沿上有一道绳磨痕，绳却不在井里。
+
+      痕迹太新了，新到像是故意留给你看的。
+
+      她说话时一直看着门口，像怕被第三个人听见。
+
+      门缝里透出一线光。
+
+      你想起自己曾是那个旁观的人，现在轮到被别人打量。
+
+      {p7_whisper} 条线索摆在桌上，最要紧的那条你自己挑。'
+    choices:
+    - text: 再走一趟，补一处细节
+      goto: p7.whisper.hub
+    - text: 按现在的判断开口
+      if: p7_whisper >= 3
+      goto: p7.whisper.bridge
+  p7.whisper.bridge:
+    title: 续篇·whisper · 落笔之前
+    text: '巷子尽头的旧铺子。铜铃无风自响了一下，又很快安静下去。
+
+      守夜的老人注意到：门口的鞋摆得很整齐，鞋尖却朝着屋外。
+
+      那句话像是回答，其实是在试探你知道多少。
+
+      纸页边缘发黄，只有最近一页还带着墨味。
+
+      那声音又近了些。
+
+      这一刻你明白了：所谓运气，不过是有人替你挡过一次。
+
+      早先那句话在此刻回响：你查到的 {p7_whisper} 条，只有一条真正改了结局。'
+    choices:
+    - text: 收束这件事
+      goto: p7.whisper.end1
+    - text: 暂且退堂，回去再想
+      goto: p7.whisper.hub
+  p7.whisper.end1:
+    title: 续篇·whisper · 结局 · 说出口
+    text: '巷子尽头的旧铺子。灶上的水烧开了，壶盖被顶得轻轻响。
+
+      守夜的老人注意到：柜台上留着一道没擦干净的指印。
+
+      两人说法只差一个细节，偏偏那个细节最要紧。
+
+      铃舌被布缠住了，所以刚才那声不是铃响。
+
+      这一次，你没有退。
+
+      那句话像一根刺，拔不出来，也忘不掉。
+
+      你以 {p7_whisper} 条线索作结。灯灭之前，事情终于有了名字。'

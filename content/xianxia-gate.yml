@@ -140,3 +140,161 @@ scenes:
     choices:
       - text: 下山
         goto: x-end-plain
+
+
+
+
+
+
+
+
+  p7.xianxia-gate.hub:
+    title: 山门问剑 · 续章
+    text: '山门前的石阶。檐下挂着的旧布被风吹得翻过来，露出褪色的字。
+
+      执事道人注意到：账房的算盘珠子拨到一半，没人再动。
+
+      同一种味道在两处出现，中间隔着不能走的路。
+
+      照片角落里多出半个人影，冲洗时没人注意到。
+
+      门缝里透出一线光。
+
+      手心出了汗，你把手插进袖口，继续往前走。
+
+      你手里有 {p7_xianxia_gate} 条线索，够开一次口了。'
+    choices:
+    - text: 去查第 1 处 —— 照片背面
+      once: true
+      do:
+        p7_xianxia_gate: 1
+      goto: p7.xianxia-gate.s1
+    - text: 去查第 2 处 —— 窗台
+      once: true
+      do:
+        p7_xianxia_gate: 1
+      goto: p7.xianxia-gate.s2
+    - text: 去查第 3 处 —— 井边
+      once: true
+      do:
+        p7_xianxia_gate: 1
+      goto: p7.xianxia-gate.s3
+    - text: 把线索摊开，问一句到底（已查 {p7_xianxia_gate} 处）
+      if: p7_xianxia_gate >= 3
+      goto: p7.xianxia-gate.gate
+  p7.xianxia-gate.s1:
+    title: 山门问剑 · 线索 1
+    text: '山门前的石阶。楼梯吱呀一声，像是有人停在了半级台阶上。
+
+      执事道人注意到：抽屉没关严，铜锁扣空空地垂着。
+
+      若按常理推，这一步该更早发生；有人把它挪后了。
+
+      有人把话说到一半就停了，剩下的都写在眼神里。
+
+      那声音又近了些。
+
+      你没有立刻作答，因为答案会改变你接下来能问的问题。
+
+      这一处让线索数来到 {p7_xianxia_gate}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_xianxia_gate: 1
+      goto: p7.xianxia-gate.hub
+  p7.xianxia-gate.s2:
+    title: 山门问剑 · 线索 2
+    text: '山门前的石阶。地上的灰被谁踩过，脚印朝着里面去，没有回来的。
+
+      执事道人注意到：井沿上有一道绳磨痕，绳却不在井里。
+
+      你认出那是熟人惯用的手法，心里咯噔一下。
+
+      她说话时一直看着门口，像怕被第三个人听见。
+
+      影子比人先动。
+
+      你忽然分不清，是自己在查这件事，还是这件事在借你完成自己。
+
+      这一处让线索数来到 {p7_xianxia_gate}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_xianxia_gate: 1
+      goto: p7.xianxia-gate.hub
+  p7.xianxia-gate.s3:
+    title: 山门问剑 · 线索 3
+    text: '山门前的石阶。灶上的水烧开了，壶盖被顶得轻轻响。
+
+      执事道人注意到：旧账的最后一页被撕掉，纸边还连着一线。
+
+      你摸了摸怀里那件旧物，它比记忆里更沉。
+
+      你认得这个手势，却想不起是在谁身上见过。
+
+      影子比人先动。
+
+      远处又响了一声，这一次你知道该往哪个方向看。
+
+      这一处让线索数来到 {p7_xianxia_gate}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_xianxia_gate: 1
+      goto: p7.xianxia-gate.hub
+  p7.xianxia-gate.gate:
+    title: 山门问剑 · 当面对质
+    text: '山门前的石阶。远处传来一声闷响，听不出是门还是雷。
+
+      执事道人注意到：信纸折了三折，最后一折压住了一个字。
+
+      你想起先前听过的半句话，忽然明白它为什么没说完。
+
+      纸页边缘发黄，只有最近一页还带着墨味。
+
+      这一次，你没有退。
+
+      远处又响了一声，这一次你知道该往哪个方向看。
+
+      {p7_xianxia_gate} 条线索摆在桌上，最要紧的那条你自己挑。'
+    choices:
+    - text: 再走一趟，补一处细节
+      goto: p7.xianxia-gate.hub
+    - text: 按现在的判断开口
+      if: p7_xianxia_gate >= 3
+      goto: p7.xianxia-gate.bridge
+  p7.xianxia-gate.bridge:
+    title: 山门问剑 · 落笔之前
+    text: '山门前的石阶。风从檐角灌进来，灯焰矮了一截。
+
+      执事道人注意到：灯芯烧成了蘑菇状，没人来剪。
+
+      你注意到对方说这话时先看了一眼门。
+
+      你摸到口袋里的旧物，它比昨天更凉了。
+
+      门缝里透出一线光。
+
+      你想起自己曾是那个旁观的人，现在轮到被别人打量。
+
+      早先那句话在此刻回响：你查到的 {p7_xianxia_gate} 条，只有一条真正改了结局。'
+    choices:
+    - text: 收束这件事
+      goto: p7.xianxia-gate.end1
+    - text: 暂且退堂，回去再想
+      goto: p7.xianxia-gate.hub
+  p7.xianxia-gate.end1:
+    title: 山门问剑 · 结局 · 说出口
+    text: '山门前的石阶。楼梯吱呀一声，像是有人停在了半级台阶上。
+
+      执事道人注意到：旧账的最后一页被撕掉，纸边还连着一线。
+
+      你注意到对方说这话时先看了一眼门。
+
+      铃舌被布缠住了，所以刚才那声不是铃响。
+
+      钟摆停了一拍。
+
+      手心出了汗，你把手插进袖口，继续往前走。
+
+      你以 {p7_xianxia_gate} 条线索作结。灯灭之前，事情终于有了名字。'

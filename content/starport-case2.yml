@@ -274,3 +274,311 @@ scenes:
     choices:
     - text: 再查一次
       goto: '@restart'
+
+
+
+
+
+
+
+
+  p7.starport-case2.hub:
+    title: 续篇·starport-case2 · 续章
+    text: '第七星港的走廊。风从檐角灌进来，灯焰矮了一截。
+
+      值班士官注意到：照片背面写着日期，墨水比正面新。
+
+      那件东西本不该出现在这里，除非有人特意带来。
+
+      账簿上的数字很整齐，整齐得不像随手记的。
+
+      这一次，你没有退。
+
+      你没有立刻作答，因为答案会改变你接下来能问的问题。
+
+      你手里有 {p7_starport_case2} 条线索，够开一次口了。'
+    choices:
+    - text: 去查第 1 处 —— 灯下
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s1
+    - text: 去查第 2 处 —— 账本
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s2
+    - text: 去查第 3 处 —— 账本
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s3
+    - text: 去查第 4 处 —— 井边
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s4
+    - text: 去查第 5 处 —— 照片背面
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s5
+    - text: 去查第 6 处 —— 井边
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s6
+    - text: 去查第 7 处 —— 账本
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s7
+    - text: 去查第 8 处 —— 门后
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s8
+    - text: 去查第 9 处 —— 楼梯口
+      once: true
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.s9
+    - text: 把线索摊开，问一句到底（已查 {p7_starport_case2} 处）
+      if: p7_starport_case2 >= 3
+      goto: p7.starport-case2.gate
+  p7.starport-case2.s1:
+    title: 续篇·starport-case2 · 线索 1
+    text: '第七星港的走廊。铜铃无风自响了一下，又很快安静下去。
+
+      值班士官注意到：墙上多了一道新划痕，和旧的那些不在同一个方向。
+
+      若按常理推，这一步该更早发生；有人把它挪后了。
+
+      你把那件东西翻过来，背面有一道被磨平的刻痕。
+
+      他终于抬起头。
+
+      你意识到，最先讲这件事的人，也许并不是亲眼所见。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.s2:
+    title: 续篇·starport-case2 · 线索 2
+    text: '第七星港的走廊。空气里有旧纸和潮木头的味道。
+
+      值班士官注意到：柜台上留着一道没擦干净的指印。
+
+      名字是真的，日期却是假的——这比全假更麻烦。
+
+      鞋底沾着别处的泥，和这院子里的土色不同。
+
+      那声音又近了些。
+
+      你忽然分不清，是自己在查这件事，还是这件事在借你完成自己。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.s3:
+    title: 续篇·starport-case2 · 线索 3
+    text: '第七星港的走廊。墙缝里渗着水，沿着砖面慢慢爬到脚边。
+
+      值班士官注意到：箱盖上的封条完整，箱底却湿了一片。
+
+      你注意到对方说这话时先看了一眼门。
+
+      他递东西过来时用了两只手，像在交还什么旧物。
+
+      纸角被风翻过去。
+
+      你没有立刻作答，因为答案会改变你接下来能问的问题。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.s4:
+    title: 续篇·starport-case2 · 线索 4
+    text: '第七星港的走廊。远处传来一声闷响，听不出是门还是雷。
+
+      值班士官注意到：旧账的最后一页被撕掉，纸边还连着一线。
+
+      若按常理推，这一步该更早发生；有人把它挪后了。
+
+      窗闩从里面插着，外面的人却知道屋里的事。
+
+      灯芯轻轻一颤。
+
+      手心出了汗，你把手插进袖口，继续往前走。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.s5:
+    title: 续篇·starport-case2 · 线索 5
+    text: '第七星港的走廊。有人刚刚离开，茶还温着，杯沿留着一道印。
+
+      值班士官注意到：绳结打的是水手结，和这里的人惯用的不一样。
+
+      答案就在眼前，只是它被摆成了另一个问题的样子。
+
+      你认得这个手势，却想不起是在谁身上见过。
+
+      你没有接话。
+
+      你意识到，最先讲这件事的人，也许并不是亲眼所见。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.s6:
+    title: 续篇·starport-case2 · 线索 6
+    text: '第七星港的走廊。门轴涩得厉害，推开时拖出长长的声响。
+
+      值班士官注意到：信纸折了三折，最后一折压住了一个字。
+
+      这一处细节，先前没有人提过，包括你自己。
+
+      有人在门槛上站过很久，尘土被踩出一道浅沟。
+
+      纸角被风翻过去。
+
+      远处又响了一声，这一次你知道该往哪个方向看。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.s7:
+    title: 续篇·starport-case2 · 线索 7
+    text: '第七星港的走廊。街口的旗子被雨打湿，垂下来遮住了半块招牌。
+
+      值班士官注意到：照片背面写着日期，墨水比正面新。
+
+      你认出那是熟人惯用的手法，心里咯噔一下。
+
+      桌布上的酒渍已经干透，杯子却摆在干净的位置。
+
+      你没有接话。
+
+      那句话像一根刺，拔不出来，也忘不掉。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.s8:
+    title: 续篇·starport-case2 · 线索 8
+    text: '第七星港的走廊。铜铃无风自响了一下，又很快安静下去。
+
+      值班士官注意到：门槛外侧的泥土被翻松过，像是刚埋了什么。
+
+      这一处细节，先前没有人提过，包括你自己。
+
+      鞋底沾着别处的泥，和这院子里的土色不同。
+
+      灯芯轻轻一颤。
+
+      你想起自己曾是那个旁观的人，现在轮到被别人打量。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.s9:
+    title: 续篇·starport-case2 · 线索 9
+    text: '第七星港的走廊。地上的灰被谁踩过，脚印朝着里面去，没有回来的。
+
+      值班士官注意到：照片背面写着日期，墨水比正面新。
+
+      你摸了摸怀里那件旧物，它比记忆里更沉。
+
+      账簿上的数字很整齐，整齐得不像随手记的。
+
+      你把手收进袖里。
+
+      手心出了汗，你把手插进袖口，继续往前走。
+
+      这一处让线索数来到 {p7_starport_case2}。'
+    choices:
+    - text: 记下，回到原处
+      do:
+        p7_starport_case2: 1
+      goto: p7.starport-case2.hub
+  p7.starport-case2.gate:
+    title: 续篇·starport-case2 · 当面对质
+    text: '第七星港的走廊。地上的灰被谁踩过，脚印朝着里面去，没有回来的。
+
+      值班士官注意到：墙上多了一道新划痕，和旧的那些不在同一个方向。
+
+      那句话像是回答，其实是在试探你知道多少。
+
+      她说话时一直看着门口，像怕被第三个人听见。
+
+      你把手收进袖里。
+
+      你把选择收在心里，面上仍旧点了点头。
+
+      {p7_starport_case2} 条线索摆在桌上，最要紧的那条你自己挑。'
+    choices:
+    - text: 再走一趟，补一处细节
+      goto: p7.starport-case2.hub
+    - text: 按现在的判断开口
+      if: p7_starport_case2 >= 3
+      goto: p7.starport-case2.bridge
+  p7.starport-case2.bridge:
+    title: 续篇·starport-case2 · 落笔之前
+    text: '第七星港的走廊。雨点敲在窗棂上，像有人在外面数数。
+
+      值班士官注意到：门口的鞋摆得很整齐，鞋尖却朝着屋外。
+
+      那件东西本不该出现在这里，除非有人特意带来。
+
+      有人在门槛上站过很久，尘土被踩出一道浅沟。
+
+      有人咳了一声。
+
+      你没有回头，怕一回头就看见自己不想确认的东西。
+
+      早先那句话在此刻回响：你查到的 {p7_starport_case2} 条，只有一条真正改了结局。'
+    choices:
+    - text: 收束这件事
+      goto: p7.starport-case2.end1
+    - text: 暂且退堂，回去再想
+      goto: p7.starport-case2.hub
+  p7.starport-case2.end1:
+    title: 续篇·starport-case2 · 结局 · 说出口
+    text: '第七星港的走廊。月光斜斜切过地面，把一样东西照得发亮。
+
+      值班士官注意到：柜台上留着一道没擦干净的指印。
+
+      这里的时间对不上，谁都没提，但谁都清楚。
+
+      你认得这个手势，却想不起是在谁身上见过。
+
+      那声音又近了些。
+
+      你没有立刻作答，因为答案会改变你接下来能问的问题。
+
+      你以 {p7_starport_case2} 条线索作结。灯灭之前，事情终于有了名字。'
