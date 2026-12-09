@@ -1,5 +1,22 @@
 # 由 scripts/migrate/json2yaml.py 从 content/demo.js 转换
 # （条件表达式已转 Python 语法；业务内容原样，未人工校对）
+# 全工程能力声明集中在根包：save/achievements/sound/hot-reload 为系统能力，
+# combat 由本包含 battle 场景使用；其余包通过各自 mode 声明。
+pack:
+  id: demo
+  name: 石桥村 · 主线入口
+  entry: start
+  requires:
+    plugins:
+    - save
+    - achievements
+    - sound
+    - hot-reload
+    - plugins.ai_gen.AiGenService
+    - combat
+    - trade
+    - diary
+    - dialogue
 scenes:
   start:
     title: 村庄 · 晨雾
@@ -89,6 +106,10 @@ scenes:
       goto: layer3.start
     - text: 周五夜，老朋友围桌跑团——骰子滚到哪，故事走到哪（元叙事短篇）
       goto: rpg.start
+    - text: 翻开一册由小说片段转成的碎片札记——十二幕，迎或退（AI 实验包·规则起草）
+      goto: n001
+    - text: 背起剑匣，去清微山门问一句道心为何（仙侠 AI 实验包·对话积木）
+      goto: x-open
   village:
     title: 石桥村 · 十字路口
     text: '村子不大，一条青石板路把铁匠铺、杂货铺和酒馆串在一起。几个孩童追跑着经过，目光落在你腰间空着的剑鞘上。

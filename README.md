@@ -17,11 +17,12 @@ dse play --root . --input "1,1,quit"   # 脚本模式：无交互跑线（CI 友
 | 命令 | 作用 |
 |---|---|
 | `dse play --root .` | 开始游戏 |
-| `dse scenes --root .` | 列出全部 587 个场景 |
+| `dse scenes --root .` | 列出全部场景（数量随内容增长，不在此写死） |
 | `dse packs --root .` | 列出内容包（manifest / 依赖声明） |
 | `dse check --root .` | 校验内容（Schema / 悬空跳转），有问题退出码 1 |
 | `dse doctor --root .` | 体检 + 内容模式 × 已装插件交叉核对 |
 | `dse saves --root .` | 列出存档位 |
+| `python scripts/stats_content.py` | 统计可达场景 / 结局 / 字数（内容规模以输出为准） |
 
 ## 内容包格式（YAML）
 
@@ -52,7 +53,7 @@ scenes:
 ```
 dict-scene-engine/
 ├── dse.yml              # 插件清单（12 插件全挂载）+ 玩家初始状态 + 数值表
-├── content/             # 39 个 YAML 内容包（587 场景 / 135 结局）
+├── content/             # 多个 YAML 内容包（实时规模跑 scripts/stats_content.py，不写死）
 ├── requirements.txt     # 引擎依赖 dse-core>=0.3.0
 ├── scripts/migrate/     # Node→Python 迁移工具链（历史留存，可复跑）
 ├── tests-py/            # 冒烟测试（check/doctor/试玩）

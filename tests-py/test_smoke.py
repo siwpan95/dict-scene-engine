@@ -4,6 +4,7 @@
 运行：pip install pytest && pytest tests-py/ -q
 """
 
+import re
 from pathlib import Path
 
 import pytest
@@ -18,10 +19,23 @@ def _clean_scripted_input(monkeypatch):
 
 
 def test_check_passes(capsys):
+    """不写死规模数字：从 check 输出与场景图双向核对，内容涨了也不会误报。"""
     from dse_core.cli import main
+    from dse_core.graph import analyze
+    from dse_core.loader import load_project
 
     assert main(["check", "--root", str(REPO)]) == 0
-    assert "587 场景" in capsys.readouterr().out
+    out = capsys.readouterr().out
+    match = re.search(r"(\d+) 场景 / (\d+) 结局", out)
+    assert match, out
+    scenes, endings = (int(x) for x in match.groups())
+
+    project = load_project(REPO)
+    report = analyze(project.dict, project.entry)
+    assert scenes == report["scenes"]
+    assert endings == len(report["endings"])
+    assert not report["unreachable"], report["unreachable"]
+    assert not report["dangling"], report["dangling"]
 
 
 def test_doctor_healthy(capsys):
